@@ -1,0 +1,9 @@
+panoptycus
+panoptycus.exe
+data/panoptycus.conf
+data/panoptycus.dat
+data/panoptycus.dat.bak
+*.o
+/tests/bin/
+savegame.dat
+android/build/
