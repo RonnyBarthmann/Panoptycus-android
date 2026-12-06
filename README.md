@@ -1,3 +1,8 @@
+# Panoptycus für Android
+
+Ein Port von [Panoptycus](https://github.com/RonnyBarthmann/Panoptycus) (Idle-/ARPG in C) auf Android 7.0 oder neuer (API-Level 21).
+Das Spiel ist fast 1:1 das gleiche nur mit zwei-Finger-Touch-Zoom/Pan und einigen zusätzlichen Button, da "Rechtsklick" ja nicht so einfach geht
+
 # ATTENTION - this fork from IdleManager is HEAVLY AI-Coded (vibe-coded based on a non-vibe-coded base)
 
 # Panoptycus – Idle-RPG-Manager (SDL2, C)
