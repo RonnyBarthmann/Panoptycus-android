@@ -1,3 +1,5 @@
+# ATTENTION: this Repo is obsolete since a Android-Target is now part of [Panoptycus](https://github.com/RonnyBarthmann/Panoptycus) itself and no longer a seperate port
+
 # Panoptycus für Android
 
 Ein Port von [Panoptycus](https://github.com/RonnyBarthmann/Panoptycus) (Idle-/ARPG in C) auf Android 7.0 oder neuer (API-Level 21).
